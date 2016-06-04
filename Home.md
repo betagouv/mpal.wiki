@@ -11,3 +11,6 @@ Règlementation ANAH
 Règlementation DGFIP
  - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000028071350 (API Particulier)
  - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000031112458&categorieLien=id (taxe foncière)
+
+Retours usagers en ligne
+ - http://www.forumconstruire.com/construire/topic-242011_start-540.php
