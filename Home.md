@@ -2,9 +2,12 @@ Liens utiles
 
  - http://daniel-azuma.com/articles/georails/part-3
 
-Règlementation
+Règlementation ANAH
  - https://www.legifrance.gouv.fr/eli/arrete/2011/2/2/DEVL1031260A/jo
  - https://www.legifrance.gouv.fr/eli/decret/2015/12/30/ETLL1529911D/jo/texte
  - https://www.legifrance.gouv.fr/affichCodeArticle.do?cidTexte=LEGITEXT000006074096&idArticle=LEGIARTI000006897199&dateTexte=&categorieLien=cid
+ - http://www.bulletin-officiel.developpement-durable.gouv.fr/fiches/BO20123/met_20120003_0100_0049.pdf (travaux simples)
+
+Règlementation DGFIP
  - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000028071350 (API Particulier)
  - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000031112458&categorieLien=id (taxe foncière)
