@@ -1,6 +1,4 @@
-Liens utiles
-
- - http://daniel-azuma.com/articles/georails/part-3
+# Liens utiles
 
 Règlementation ANAH
  - https://www.legifrance.gouv.fr/eli/arrete/2011/2/2/DEVL1031260A/jo
@@ -18,3 +16,6 @@ Règlementation DGFIP
 
 Retours usagers en ligne
  - http://www.forumconstruire.com/construire/topic-242011_start-540.php
+
+Technique
+ - http://daniel-azuma.com/articles/georails/part-3
