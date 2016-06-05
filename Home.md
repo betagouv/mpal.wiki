@@ -9,6 +9,9 @@ Règlementation ANAH
  - http://www.bulletin-officiel.developpement-durable.gouv.fr/fiches/BO20123/met_20120003_0100_0049.pdf (travaux simples)
  - http://www.bulletin-officiel.developpement-durable.gouv.fr/fiches/BO200210/A0100053.htm (notamment obligation de résidence)
 
+Règlementation des Certificats d'Economie d'Energie
+ - http://www.bulletin-officiel.developpement-durable.gouv.fr/fiches/BO20149/met_20140009_0100_0032.pdf
+
 Règlementation DGFIP
  - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000028071350 (API Particulier)
  - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000031112458&categorieLien=id (taxe foncière)
