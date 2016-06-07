@@ -22,5 +22,10 @@
  - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000028071350 (API Particulier)
  - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000031112458&categorieLien=id (taxe foncière)
 
+## Interface utilisateur
+
+- http://references.modernisation.gouv.fr/accessibilite-numerique
+- http://opquast.com/fr/
+
 ## Technique
  - http://daniel-azuma.com/articles/georails/part-3
