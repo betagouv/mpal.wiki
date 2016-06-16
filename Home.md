@@ -32,3 +32,4 @@
 
 ## Technique
  - http://daniel-azuma.com/articles/georails/part-3
+ - https://github.com/sgmap/svair-mock/blob/master/data/results.json
