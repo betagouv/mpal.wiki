@@ -23,6 +23,10 @@
  - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000028071350 (API Particulier)
  - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000031112458&categorieLien=id (taxe foncière)
 
+## CNIL
+ - https://www.cnil.fr/fr/loi-78-17-du-6-janvier-1978-modifiee#CHAPITRE4
+ - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000030972764&dateTexte=&categorieLien=id (France Connect)
+
 ## Referentiels données
 - http://www.anah.fr/decideurs-publics/les-operations-programmees/trouver-une-operation-programmee/
 
