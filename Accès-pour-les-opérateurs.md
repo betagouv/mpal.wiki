@@ -34,7 +34,6 @@ curl -H "Authorization: Token token=test" -X POST --data @docs-api/plan_travaux.
 
 [Fichier JSON exemple](https://raw.githubusercontent.com/sgmap/mpal/dev/docs-api/plan_travaux.json)  
 
-La page permettant à l'opérateur de transmettre la demande de financement à l'ANAH (qu'on appelle parfois "fiche de synthèse") reconstitue une description du projet de travaux à partir du plan de travaux, dans la mesure où cela est possible, et permet de la corriger manuellement.
 
 ### Interface "Plan de financement"
 
@@ -57,6 +56,13 @@ curl -H "Authorization: Token token=test" -X POST --data @docs-api/plan_financem
 ## Interfaces (CSV)
 
 La page permettant à l'opérateur de transmettre la demande de financement à l'ANAH ("fiche de synthèse") fournit également une section "déposer un plan de travaux", permettant de transmettre un fichier: ce ficher devra être au format CSV (exportable depuis Excel, Google Docs etc.) et contenir les mêmes champs que les structures ci-dessus: cette opération est reroutée sur l'appel des deux API décrites ci-dessus.
+
+
+## Transmission à l'ANAH
+
+La page permettant à l'opérateur de transmettre la demande de financement à l'ANAH (qu'on appelle parfois "fiche de synthèse") reconstitue une description du projet de travaux à partir du plan de travaux, dans la mesure où cela est possible, et permet de la corriger manuellement.
+
+Elle est accessible à cette adresse : http://anah-demo.beta.gouv.fr/projets/{id}/demande
 
 ## Vos retours
 
