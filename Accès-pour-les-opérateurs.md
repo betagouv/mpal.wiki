@@ -26,6 +26,14 @@ Vous êtes opérateur et vous participez à la phase d'essais "à blanc" de la p
  - entreprise
  - scenario (un parmi "souhaite", "preconise", "retenu")
 
+Exemple de requête curl : 
+
+```
+curl -H "Authorization: Token token=test" -X POST --data @docs-api/plan_travaux.json "http://anah-demo.beta.gouv.fr/api/v1/projets/3/plan_travaux" -i
+```
+
+[Fichier JSON exemple](https://raw.githubusercontent.com/sgmap/mpal/dev/docs-api/plan_travaux.json)  
+
 La page permettant à l'opérateur de transmettre la demande de financement à l'ANAH (qu'on appelle parfois "fiche de synthèse") reconstitue une description du projet de travaux à partir du plan de travaux, dans la mesure où cela est possible, et permet de la corriger manuellement.
 
 ### Interface "Plan de financement"
@@ -39,6 +47,12 @@ La page permettant à l'opérateur de transmettre la demande de financement à l
 - Les champs suivants sont pris en compte pour la structure "subvention":
  - libelle
  - montant
+
+```
+curl -H "Authorization: Token token=test" -X POST --data @docs-api/plan_financements.json "http://anah-demo.beta.gouv.fr/api/v1/projets/3/plan_financements" -i
+```
+
+[Fichier JSON exemple](https://raw.githubusercontent.com/sgmap/mpal/dev/docs-api/plan_financement.json)  
 
 ## Interfaces (CSV)
 
