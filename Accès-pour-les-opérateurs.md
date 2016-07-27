@@ -43,3 +43,9 @@ La page permettant à l'opérateur de transmettre la demande de financement à l
 ## Interfaces (CSV)
 
 La page permettant à l'opérateur de transmettre la demande de financement à l'ANAH ("fiche de synthèse") fournit également une section "déposer un plan de travaux", permettant de transmettre un fichier: ce ficher devra être au format CSV (exportable depuis Excel, Google Docs etc.) et contenir les mêmes champs que les structures ci-dessus: cette opération est reroutée sur l'appel des deux API décrites ci-dessus.
+
+## Vos retours
+
+Nous sommes à l'écoute de tous les retours de votre part concernant le fonctionnement de cette interface, nous nous intéressons en particulier aux questions suivantes:
+  - rencontrez-vous des difficultés pour établir la correspondance entre votre processus de gestion actuel et la modélisation de vos données, et les interfaces que nous fournissons ?
+  - quelles opportunités voyez-vous pour raccourcir les délais de traitement des demandes en vous appuyant sur ces interfaces ?
