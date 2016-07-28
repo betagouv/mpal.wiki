@@ -55,8 +55,9 @@ curl -H "Authorization: Token token=test" -X POST --data @docs-api/plan_financem
 
 ## Interfaces (CSV)
 
-La page permettant à l'opérateur de transmettre la demande de financement à l'ANAH ("fiche de synthèse") fournit également une section "déposer un plan de travaux", permettant de transmettre un fichier: ce ficher devra être au format CSV (exportable depuis Excel, Google Docs etc.) et contenir les mêmes champs que les structures ci-dessus: cette opération est reroutée sur l'appel des deux API décrites ci-dessus.
+La page permettant à l'opérateur de transmettre la demande de financement à l'ANAH ("fiche de synthèse") fournit également une section "déposer un plan de travaux", permettant de transmettre un fichier: ce ficher devra être au format CSV (exportable depuis Excel, Google Docs etc.) et contenir les mêmes champs que les structures ci-dessus: cette opération est reroutée sur l'appel de l'API plan de travaux décrite ci-dessus.
 
+[Exemple de fichier CSV de plan de travaux](https://raw.githubusercontent.com/sgmap/mpal/dev/docs-api/travaux.csv)
 
 ## Transmission à l'ANAH
 
