@@ -7,6 +7,9 @@ Vous êtes opérateur et vous participez à la phase d'essais "à blanc" de la p
 * les identifiants suivants sont disponibles pour simuler des demandeurs (couples numéro fiscal/référence d'avis):
   * 88/1588 département 88
   * 95/1595 département 95
+  * 25/1525 département 25
+
+
 * le bouton "Reset" réinitialise la base: tous les projets des demandeurs sont supprimés; les liens que vous avez reçus par mail ne sont plus valides et occasionneront des erreurs "Vous n'avez pas accès à cette page"
 * vous serez plusieurs à avoir accès à cette instance de démo: potentiellement les données que vous saisissez peuvent disparaître à tout moment, ne prolongez pas vos sessions de test :)
 
