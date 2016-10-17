@@ -10,7 +10,11 @@ Vous êtes opérateur et vous participez à la phase d'essais "à blanc" de la p
   * 25/1525 département 25
 
 
+* Pour accéder à la plate-forme en tant qu'opérateur, il est indispensable sur cette version béta de cliquer sur le lien reçu, consultable sur http://anah-demo.beta.gouv.fr/letter_opener
+(Si les mails n'apparaissent pas, cliquez sur "Refresh" pour mettre à jour la page)
+
 * le bouton "Reset" réinitialise la base: tous les projets des demandeurs sont supprimés; les liens que vous avez reçus par mail ne sont plus valides et occasionneront des erreurs "Vous n'avez pas accès à cette page"
+
 * vous serez plusieurs à avoir accès à cette instance de démo: potentiellement les données que vous saisissez peuvent disparaître à tout moment, ne prolongez pas vos sessions de test :)
 
 ## Transmission à l'ANAH
