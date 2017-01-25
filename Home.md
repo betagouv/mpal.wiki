@@ -1,13 +1,13 @@
 # Liens utiles
 
 ## Environnements
-
 - Prod : http://anah.beta.gouv.fr (pas encore opérationnelle)
 - Pré-prod : http://anah-demo.beta.gouv.fr
 - Staging : https://aideanah-staging.herokuapp.com
 
 ## Tableau de planification
-- JIRA : https://anah-produits.atlassian.net/secure/RapidBoard.jspa
+- JIRA : https://anah-produits.atlassian.net/secure/RapidBoard.jspa
+- Confluence : https://anah-produits.atlassian.net/wiki/
 
 ## Retours usagers en ligne
  - http://www.forumconstruire.com/construire/topic-242011_start-540.php
