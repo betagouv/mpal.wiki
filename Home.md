@@ -2,8 +2,9 @@
 
 ## Environnements
 
-- Démo: http://anah-demo.beta.gouv.fr/
-- Prod: http://anah.beta.gouv.fr/ (pas encore opérationnelle)
+- Prod : http://anah.beta.gouv.fr (pas encore opérationnelle)
+- Pré-prod : http://anah-demo.beta.gouv.fr
+- Staging : https://aideanah-staging.herokuapp.com
 
 ## Tableau de planification
 - JIRA : https://anah-produits.atlassian.net/secure/RapidBoard.jspa
