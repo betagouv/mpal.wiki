@@ -12,7 +12,7 @@ Au 1er février 2017, le site est hébergé sur différentes plateformes.
 
 ## Eolas
 
-* Espace d'administration : https://my.eolas.fr (credentials dans [KeePassX](https://github.com/sgmap/mpal/wiki/Administration#mots-de-passe)).
+* Espace d'administration : https://my.eolas.fr (identifiants dans [KeePassX](https://github.com/sgmap/mpal/wiki/Administration#mots-de-passe)).
 
 ### Comment obtenir un accès SSH aux serveurs de preprod ou prod
 
