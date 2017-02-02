@@ -2,7 +2,7 @@ Le service "Les aides de l'ANAH" simplifie les demandes d'aides à la rénovatio
 
 Cette page récapitule les différents aspects du produit : fonctionnement, vocabulaire employé, etc. 
 
-## Aperçu général du processus
+## Vue d'ensemble du processus
 
 [[images/processus-dossier.png]]
 
