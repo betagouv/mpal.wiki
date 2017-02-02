@@ -6,7 +6,7 @@ Cette page récapitule les différents aspects du produit : fonctionnement, voca
 
 [[images/processus-dossier.png]]
 
-## Dépôt du dossier
+## Renseignement avant demande
 
 Le **demandeur** est la personne à l'origine d'une demande d'aide à la rénovation. Par exemple, "je voudrais remplacer ma chaudière par un modèle plus performant énergétiquement".
 
@@ -23,7 +23,7 @@ Le demandeur va ensuite choisir d'entrer en contact :
 
 Dans le cas d'un opérateur choisi directement par le demandeur, la discussion va pouvoir s'établir. Dans le cas d'un PRIS, le demandeur reçoit plus tard une notification avec la liste des opérateurs recommandés par le PRIS. Il peut alors choisir d'entrer en contact avec un de ces opérateurs recommandés.
 
-## Construction du projet avec l'opérateur
+## Montage du dossier avec l'opérateur avant la demande
 
 Une fois invité sur le projet, l'opérateur est libre de contacter le demandeur par le moyen de son choix : messagerie intégrée au site, téléphone, etc. [TODO: à confirmer]
 
