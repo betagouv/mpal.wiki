@@ -1,4 +1,4 @@
-Le projet "Les aides de l'ANAH" simplifie les demandes d'aides à la rénovation de logement.
+Le service "Les aides de l'ANAH" simplifie les demandes d'aides à la rénovation de logement.
 
 Cette page récapitule les différents aspects du produit : fonctionnement, vocabulaire employé, etc. 
 
