@@ -2,6 +2,10 @@ Le service "Les aides de l'ANAH" simplifie les demandes d'aides à la rénovatio
 
 Cette page récapitule les différents aspects du produit : fonctionnement, vocabulaire employé, etc. 
 
+## Aperçu général du processus
+
+[[images/processus-dossier.png]]
+
 ## Dépôt du dossier
 
 Le **demandeur** est la personne à l'origine d'une demande d'aide à la rénovation. Par exemple, "je voudrais remplacer ma chaudière par un modèle plus performant énergétiquement".
