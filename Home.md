@@ -10,7 +10,7 @@ Pour une vue générale du fonctionnement du service, et du vocabulaire employé
 - Staging : https://aideanah-staging.herokuapp.com
 
 ## Tableau de planification
-- JIRA : https://anah-produits.atlassian.net/secure/RapidBoard.jspa
+- JIRA : https://anah-produits.atlassian.net/projects/PF/issues
 - Confluence : https://anah-produits.atlassian.net/wiki/
 
 ## Hébergement
