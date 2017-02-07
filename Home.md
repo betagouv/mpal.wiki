@@ -47,5 +47,6 @@ Voir la page [[Hébergement]].
 - http://opquast.com/fr/
 
 ## Technique
- - http://daniel-azuma.com/articles/georails/part-3
- - https://github.com/sgmap/svair-mock/blob/master/data/results.json
+- Fonctionnement de [Clavis], le service de SSO utilisé
+- http://daniel-azuma.com/articles/georails/part-3
+- https://github.com/sgmap/svair-mock/blob/master/data/results.json
