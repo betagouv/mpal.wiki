@@ -1,5 +1,7 @@
 Le projet utilise CircleCI pour l'intégration et le déploiement continu.
 
+_Voir aussi : [[Hébergement]]_
+
 ## Staging
 https://aideanah-staging.herokuapp.com
 
