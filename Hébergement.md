@@ -2,7 +2,7 @@ Au 1er février 2017, le site est hébergé sur différentes plateformes.
 
 ## Scalingo
 
-* Administration de la preprod : https://my.scalingo.com/apps/anah-preprod
+* Administration de la pré-prod : https://my.scalingo.com/apps/anah-demo
 * Administration de la production : https://my.scalingo.com/apps/anah-production
 
 ### Comment obtenir accès aux panneaux d'administration
