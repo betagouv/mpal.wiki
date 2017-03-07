@@ -2,6 +2,8 @@ Cette page rassemble quelques astuces, commandes et réglages pratiques pour [gi
 
 # Réglages
 
+Réglages utiles, à taper dans un terminal :
+
 ```shell
 # Permet à `git pull` d'effectuer des rebases (plutôt que des commits de merge)
 git config --global pull.rebase true
