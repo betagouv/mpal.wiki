@@ -12,7 +12,7 @@ git config --global pull.rebase true
 git config --global rebase.autoStash true
 
 # Organise automatiquement les commits préfixés par `fixup!` ou `squash!` lors d'un rebase interactif
-git config --global rebase.autoStash true
+git config --global rebase.autoSquash true
 
 # Suit automatiquement les fichiers renommés lors d'un `git log` ou `git blame`
 git config --global log.follow true
