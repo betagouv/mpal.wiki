@@ -81,3 +81,37 @@ Elles sont à placer dans le fichier de configuration de git (`~/.gitconfig`) :
     #    Supprime toutes les branches déjà mergées dans `staging` ou `master`.
     cleanb = "!git branch --merged | grep  -v '\\*\\|master\\|staging\\|dev' | xargs -n 1 -I % bash -c 'git push --delete origin % ; git branch -d %'"
 ```
+
+## Utilisation des commandes
+
+Cela permet d'avoir une séquence de travail de la forme :
+
+**Proposer une PR**
+
+- Créer et configurer une branche pour une nouvelle fonctionnalité : `git feat ma-story`
+- Écrire du code
+- Committer les changements : `git commit -m "PF233 implémente ma story"`
+- Publier la branche pour préparer la PR : `git pfo`
+- Créer une PR (sur Github)
+
+**Modifier une PR**
+
+- Prendre en compte les commentaires et rajouter des commits : `git commit -m "fixup! PF233 implémente ma story"`
+- Intégrer les changements dans les commits originaux : `git rebase -i`
+- Rebaser la branche : `git pull`
+- Publier la branche mise à jour : `git pfo`
+
+**Après le merge de la PR**
+
+- Mette à jour staging : `git checkout staging && git pull`
+- Nettoyer les branches mergées : `git cleanb`
+
+**N.B. : Conventions**
+
+_Ces commandes se basent sur quelques conventions :_
+
+- _la remote du projet forké s'appelle `origin`_
+- _la remote du projet original s'appelle `upstream`_
+- _la branche par défaut s'appelle `staging`_
+
+_N'hésitez pas à modifier ces commandes localement pour les adapter à vos propres conventions :)_
