@@ -4,5 +4,5 @@ Un dossier est transmis dans Opal lorsqu'il est complet - c'est à dire lorsque 
 
 ## Documentation
 
-- [[Documentation technique | files/opal/api_opal_v0.2.swagger.json]] (JSON)
+- [[Documentation technique | files/opal/api_opal_v0.2.swagger.json]] (JSON ; à copier/coller dans http://editor.swagger.io)
 - [[Documentation fonctionnelle |  files/opal/Opal_spec_fonctionnelle_v0.2.docx]] (docx)
