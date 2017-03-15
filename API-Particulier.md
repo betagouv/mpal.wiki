@@ -1,4 +1,4 @@
-Un particulier est éligible ou non à des subventions en fonction de ses revenus.
+Un particulier est éligible ou non à des subventions de l'Anah en fonction de ses revenus.
 
 Pour déterminer l’éligibilité, le service utilise l'[API Particulier](https://particulier.api.gouv.fr/) pour récupérer les avis d'impositions des occupants du logement.
 
