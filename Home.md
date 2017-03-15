@@ -14,9 +14,17 @@ Pour une vue générale du fonctionnement du service, et du vocabulaire employé
 - Confluence : https://anah-produits.atlassian.net/wiki/
 
 ## Hébergement
+
 Voir la page [[Hébergement]].
 
+## API utilisées
+
+- [[API Particulier]] : récupérer les avis d'imposition des occupants.
+- [[API BAN]] : convertir une adresse postale en donnée structurée.
+- [[Clavis]] : le service de <abbr title="Single Sign-On">SSO</abbr> utilisé par l'Anah.
+
 ## Retours usagers en ligne
+
  - http://www.forumconstruire.com/construire/topic-242011_start-540.php
  - http://forums.futura-sciences.com/habitat-bioclimatique-isolation-chauffage/633017-subvention-habiter-mieux-avis-25-de-gain-energetique.html
 
@@ -32,7 +40,7 @@ Voir la page [[Hébergement]].
  - http://www.bulletin-officiel.developpement-durable.gouv.fr/fiches/BO20149/met_20140009_0100_0032.pdf
 
 ## Règlementation DGFIP
- - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000028071350 (API Particulier)
+
  - https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000031112458&categorieLien=id (taxe foncière)
 
 ## CNIL
@@ -45,8 +53,3 @@ Voir la page [[Hébergement]].
 ## Interface utilisateur
 - http://references.modernisation.gouv.fr/accessibilite-numerique
 - http://opquast.com/fr/
-
-## Technique
-- Fonctionnement de [[Clavis]], le service de SSO utilisé
-- http://daniel-azuma.com/articles/georails/part-3
-- https://github.com/sgmap/svair-mock/blob/master/data/results.json
