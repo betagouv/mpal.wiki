@@ -1,0 +1,282 @@
+﻿ {
+ "swagger": "2.0",
+    "info": {
+        "title": "Creation de dossier API",
+        "description": "API de creation de dossier et de consultation de l'état d'un dossier",
+        "version": "1.0.0"
+    },
+	"host": "opal.anah.gouv.fr",
+    "schemes": [
+        "https"
+    ],
+	"basePath": "/v1",
+    "produces": [
+        "application/json"
+    ],
+	 "paths": {
+        "/createDossier": {
+            "post": {
+                "summary": "Service de creation de dossier",
+                "description": "Ce service permet de creer un dossier dans OPAL",
+                "parameters": 
+                   [ {
+						"name": "Un Dossier",
+                        "in": "body",
+                        "description": "Un dossier",
+                        "required": true,
+						"schema": {
+                            "$ref": "#/definitions/Dossier"
+                        }
+                    }]
+                ,
+                "responses": {
+                    "200": {
+                        "description": "La reponse normale",
+                        "schema": {
+                            "$ref": "#/definitions/InformationDossier"
+                        }
+                        }
+                    ,
+                    "default": {
+                        "description": "Unexpected Errors",
+                        "schema": {
+                            "$ref": "#/definitions/Errors"
+                        }
+                    }
+				}
+                }
+            }
+        ,
+		 "/getEtatDossier": {
+            "post": {
+                "summary": "Service de creation de dossier",
+                "description": "Ce service permet de demander l'état du dossier",
+                "parameters": 
+                    [{
+						"name": "Un Identifiant Dossier",
+                        "in": "body",
+                        "description": "Un Identifiant Dossier",
+                        "required": true,
+						"schema": {
+                            "$ref": "#/definitions/IdentifiantDossier"
+                        }
+                    }]
+                ,
+                "responses": {
+                    "200": {
+                        "description": "La reponse normale",
+                        "schema": {
+                            "$ref": "#/definitions/EtatDossier"
+                        }
+                        }
+                    ,
+                    "default": {
+                        "description": "Unexpected Errors",
+                        "schema": {
+                            "$ref": "#/definitions/Errors"
+                        }
+                    }
+				}
+                }
+            }
+        },
+		 "definitions": {
+			 		 "IdentifiantDossier":{
+	"description": "les identifiants du dossier - un seul champ sera utilisé pour la recherche par ordre de priorité dos_numero, puis dos_id puis dos_numero_plateforme - il faut donc avoir dos_numero et dos_id à null pour faire une recherche sur le dos_numer_plateforme",
+	"type":"object",
+	"properties":
+	{
+		"dos_numero":{"type":"string","maxLength":50,"description":"Le numero du dossier."},
+		"dos_id":{"type":"integer","format":"int64","description":"Clef primaire du dossier"},
+		"dos_numero_plateforme":{"type":"string","maxLength":50,"description":"Le numero plateforme du dossier"}
+		 }}	,
+		 "EtatDossier":{
+	"description": "Etat du dossier",
+	"type":"object",
+	"properties":
+	{
+		"dos_numero":{"type":"string","maxLength":50,"description":"Le numero du dossier.- null si le dossier n'a pas encore de numéro"},
+		"dos_id":{"type":"integer","format":"int64","description":"Clef primaire du dossier"},
+		"pos_id":{"type":"integer","format":"int64","description":"Clef primaire de la position du dossier"},
+		"pos_code":{"type":"string","maxLength":20,"description":"Le code de la position dossier"},
+		"pos_libelle":{"type":"string","maxLength":150,"description":"Le libellé de la position du dossier"},
+		"pos_description":{"type":"string","maxLength":400,"description":"La description de la position du dossier"},
+		 },
+	"required": [
+	"dos_id",
+	"pos_id",
+	"pos_code",
+	"pos_libelle",
+	"pos_description"
+	]
+	
+		 }	,
+	"Dossier":{
+	"description": "Dossier",
+	"type":"object",
+	"properties":
+	{
+		"dos_numero_plateforme":{"type":"string","maxLength":50,"description":"Le numero plateforme du dossier qui sera utiliser pour le service de consultation de l'état du dossier"},
+		"dos_date_depot":{"type":"string","format":"date","description":"date de dépot du dossier - obligatoire pour choisir les règlementations - sinon erreur Le paramètre de service :DAT_ACTIVE est null alors qu'il ne devrait pas l'être!"},
+		"uti_id_clavis":{"type":"integer","format":"int64","description":"identifiant clavis de l'instructeur qui sera utiliser pour trouver le gestionnaire du dossier"},
+		"demandeur":{
+			"description":"Demandeur du dossier",
+			"type":"object",
+			"properties":
+			{
+			"dmd_nb_occupants":{"type":"number","format":"double","description":"nombre d'occupant du logement"},
+			"dmd_revenu_occupants":{"type":"number","format":"double","description":"Revenu fiscal de l'ensemble des occupants du logement"},
+			"qdm_id":{"type":"integer","format":"int64","description":"Clef primaire de la qualité du demandeur (voir table de ref pour valeurs possible)"},
+			"cad_id":{"type":"integer","format":"int64","description":"Clef primaire de la catégorie du demandeur (voir table de ref pour valeurs possible)"},
+			"std_id":{"type":"integer","format":"int64","description":"Clef primaire du statut du demandeur (voir table de ref pour valeurs possible)"},	
+			"mcd_id":{"type":"integer","format":"int64","description":"Clef primaire du motif de changement du demandeur (voir table de ref pour valeurs possible)"},
+			"dmd_commentaire":{"type":"string","maxLength":4000,"description":"commentaire sur le demandeur qui s'affiche dans l'onglet demandeur"},
+			
+			"personne_physique":{
+				"description":"personne physique associée au demandeur du dossier - pph_id_demandeur",
+				"type":"object",
+				"properties":
+				{
+				"civ_id":{"type":"integer","format":"int64","description":"Clef primaire de la civilité de la personne (voir table de ref)"},
+				"rmt_id":{"type":"integer","format":"int64","description":"Clef primaire du régime matrimonial (voir table de ref)"},
+				"pph_nom":{"type":"string","maxLength":50,"description":"nom du demandeur"},
+				"pph_prenom":{"type":"string","maxLength":40,"description":"prenom du demandeur"},
+				"pph_mel":{"type":"string","maxLength":150,"description":"mail du demandeur : format xx@xx","pattern":".*@.*"},
+				"pph_telephone":{"type":"string","maxLength":20,"description":"telephone du demandeur","pattern":"[0-9]*"},
+				"pph_date_naissance":{"type":"string","format":"date","description":"date de naissance du demandeur"},
+				"adresse_postale":{
+					"description":"adresse postale du demandeur - adp_id",
+					"type":"object",
+					"properties":
+					{
+					"pay_id":{"type":"integer","format":"int64","description":"Clef primaire du pays - 1 = france-  comment gerer les adresse à l'étranger"},
+					"adp_ligne_1":{"type":"string","maxLength":38,"description":"adresse ligne 1"},
+					"adp_ligne_2":{"type":"string","maxLength":38,"description":"adresse ligne 2"},
+					"adp_ligne_3":{"type":"string","maxLength":38,"description":"adresse ligne 3"},
+					"adp_ligne_4":{"type":"string","maxLength":38,"description":"adresse ligne 4 - non affiché dans opal"},
+					"adp_localite":{"type":"string","maxLength":150,"description":"localite - a mettre en majuscule"},
+					"adp_code_postal":{"type":"string","maxLength":6,"description":"code postal"}
+					},
+					"required": [
+					"pay_id",
+					"adp_localite",
+					"adp_code_postal"
+					]
+					}
+				},
+	"required": [
+	"civ_id",
+	"pph_nom",
+	"adresse_postale"
+	]
+			}
+			},
+	"required": [
+	"dmd_nb_occupants",
+	"dmd_revenu_occupants",
+	"qdm_id",
+	"cad_id",
+	"personne_physique"
+	]
+	
+		}
+		,
+		"immeuble":{
+					"description":"Immeuble- imm_id",
+					"type":"object",
+					"properties":
+					{
+						"imm_numero_cadastre":{"type":"string","maxLength":8,"minLength":8,"description":"numero cadastre de l'onglet immeuble :Le numéro de cadastre doit être composé de 8 caractères."},
+						"ons_id_sante":{"type":"integer","format":"int64","description":"clef primaire de la table oui_non_nsp (voir table de ref) optionnel 1 = oui, 2= non , 3 = nsp --> Correspond au champ santé de l'onglet immeuble"},
+						"ons_id_energie":{"type":"integer","format":"int64","description":"clef primaire de la table oui_non_nsp (voir table de ref) optionnel 1 = oui, 2= non , 3 = nsp --> Correspond au champ énergie de l'onglet immeuble"},
+						"ons_id_securite":{"type":"integer","format":"int64","description":"clef primaire de la table oui_non_nsp (voir table de ref) optionnel 1 = oui, 2= non , 3 = nsp --> Correspond au champ sécurité de l'onglet immeuble"},
+						"imm_si_arrete_peril":{"type":"boolean","default":false,"description":"Correspond au libelle L'immeuble fait-il l'objet d'un arrêté de péril ?"},
+						"imm_si_grille_degradation":{"type":"boolean","default":false,"description":"Correspond au libelle L'immeuble fait-il l'objet d'une grille dégradation Anah ? "},
+						"imm_indicateur_degradation":{"type":"number","format":"double","minimum":0,"maximum":1,"description":" entre zéro et 1  : sera arondi à 3 chiffre après la virgule --> Correspond au libelle Indicateur dégradation affiché et obligatoire si imm_si_grille_degradation est à true"},
+						"imm_si_insalubrite_averee":{"type":"boolean","default":false,"description":"Correspond au libelle Une insalubrité est elle avérée (grille d'insalubrité Anah) sur les parties communes de l'immeuble ? "},
+						"imm_coefficient_insalubrite":{"type":"number","format":"double","minimum":0,"maximum":1,"description":"entre zéro et 1 : sera arondi à 3 chiffre après la virgule --> Correspond au libelle Coefficient d'insalubrité affiché et obligatoire si imm_si_insalubrite_averee est à true"},
+						"aup_id":{"type":"integer","format":"int64","description":"clef primaire de la table autre procédures (voir table de ref)  correspond au champs autre procédures de l'onglet immeuble"},
+						"aut_id":{"type":"integer","format":"int64","description":"clef primaire de la table autonomie (voir table de ref) optionnel 1 = oui, 2= non , 3 = nsp --> Correspond au champ santé de l'onglet immeuble"},
+						"tim_id":{"type":"integer","format":"int64","description":"clef primaire de la table type d'immeuble (voir table de ref) correspond au champ type d'immeuble de l'onglet immeuble"},
+						"imm_surface_totale_locaux":{"type":"number","format":"double","minimum":0,"maximum":100000,"description":"Correspond au champ Surface totale des locaux : a transformer en number(7,2)"},
+						"imm_annee_achevement":{"type":"number","format":"int64","minimum":0,"description":"obligatoire --> Correspond au champ Année d'achèvement"},
+						"imm_commentaire":{"type":"string","maxLength":4000,"description":"correspond au champ Commentaire de la section autre information de l'onglet immeuble"},
+						"imm_si_deja_subventionne":{"type":"boolean","default":false,"description":"Correspond au champ Subvention ANAH dans les 5 dernières années ? de l'onglet immeuble"},
+						"ntr_id":{"type":"integer","format":"int64","description":"clef primaire de la table nature travaux (voir table de ref)  correspond au champ nature des travaux de l'onglet immeuble"},
+						"imm_tantiemes_generaux":{"type":"integer","format":"int64","minimum":0,"maximum":9999999999,"description":"correspond au champ Tantièmes généraux de l'immeuble  de l'onglet immeuble"},
+						"imm_autres_tantiemes_1":{"type":"integer","format":"int64","minimum":0,"maximum":9999999999,"description":"correspond au champ Tantièmes généraux de l'immeuble  de l'onglet immeuble"},
+						"imm_autres_tantiemes_2":{"type":"integer","format":"int64","minimum":0,"maximum":9999999999,"description":"correspond au champ Tantièmes généraux de l'immeuble  de l'onglet immeuble"},
+						"imm_autres_tantiemes_3":{"type":"integer","format":"int64","minimum":0,"maximum":9999999999,"description":"correspond au champ Tantièmes généraux de l'immeuble  de l'onglet immeuble"},
+						"imm_si_procedure_insalubrite":{"type":"boolean","default":false,"description":"correspond au champs L'immeuble fait-il l'objet d'une procédure insalubrité de l'onglet immeuble "},
+						"imm_zone_urbaine_sensible":{"type":"string","maxLength":150,"description":"Correspond au champ Zone sensible de l'onglet immeuble"},
+						"imm_nom_copropriete":{"type":"string","maxLength":150,"description":"Correspond au champ nom de la copropriété de l'onglet immeuble"},			
+				        "adresse_geographique":{
+							"description":"adresse géographique principale - adg_id_principale ",
+							"type":"object",
+							"properties":
+							{
+							"adg_ligne_1":{"type":"string","maxLength":38,"description":"adresse ligne 1"},
+							"adg_ligne_2":{"type":"string","maxLength":38,"description":"adresse ligne 2"},
+							"adg_ligne_3":{"type":"string","maxLength":38,"description":"adresse ligne 3"},
+							"adg_ligne_4":{"type":"string","maxLength":38,"description":"adresse ligne 4 - non affiché dans OPAL"},
+							"cdp_code_postal":{"type":"string","maxLength":6,"description":"code postal"},
+							"com_code_insee":{"type":"string","maxLength":4,"description":"code insee de la commune"},
+							"dpt_numero":{"type":"string","maxLength":3,"description":"code insee du département"}
+							}
+							,
+							"required": [
+							"cdp_code_postal",
+							"com_code_insee",
+							"dpt_numero"
+							]
+							}
+	
+					}
+					,
+					"required": [
+					"imm_annee_achevement",
+					"adresse_geographique",
+					"ntr_id"
+					]
+		}
+					
+					
+	},
+	"required": [
+	"dos_numero_plateforme",
+	"uti_id_clavis",
+	"demandeur",
+	"immeuble"
+	]
+	},
+		 
+		 "InformationDossier":{
+	"description": "les informations sur le dossier",
+	"type":"object",
+	"properties":
+	{
+		"dos_numero":{"type":"string","maxLength":50,"description":"Le numero du dossier. Ce champ est vide si la date de dépot n'a pas été fourni"},
+		"dos_id":{"type":"integer","format":"int64","description":"Clef primaire du dossier"}	
+		 },
+	"required": ["dos_id"] 
+		}		 	 
+,
+		         "Errors": {
+            "type": "array",
+			"items" :{
+				"type": "object",
+				"properties": {
+					"code": {
+						"type": "integer",
+						"format": "int32"
+					},
+					"message": {
+						"type": "string"
+					}
+				}
+                
+            }
+        }
+		 }
+}
+ 
