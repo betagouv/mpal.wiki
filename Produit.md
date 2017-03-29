@@ -31,7 +31,19 @@ Si l'opérateur n'est pas adéquat pour le projet, le demandeur peut choisir de 
 
 Une fois que le demandeur est satisfait du contact avec l'opérateur, il choisit **s'engager** avec cet opérateur. À ce stade l'opérateur le suivra tout au long de son projet de rénovation, et il ne sera plus possible d'en changer simplement.
 
-## TODO: Transmission dans OPAL
+L'opérateur construit une proposition de projet. Une fois enregistrée, il propose cette proposition au demandeur.
 
-## TODO: Instructeur
+Le demandeur peut accepter la proposition – ou contacter l'opérateur pour demander des changements. S'il accepte la proposition, son dossier est transmis aux service instructeur.
+
+## Instruction
+
+Une fois le dossier transmis aux service instructeur, un **instructeur** employé par une collectivité territoriale va examiner le dossier, et vérifier qu'il est bien complet.
+
+## Transmission dans OPAL
+
+Une fois que l'instructeur approuve le projet, il le transmet à **Opal**, la plateforme de l'Anah pour l'examen des dossiers. Cette transmission se fait en cliquant sur un bouton. Il n'est désormais plus possible de modifier le dossier dans la plateforme.
+
+## La suite
+
+Le reste de l'instruction de la demande de subvention se fait en dehors de la plateforme. Le demandeur est contacté ultérieurement pour l'informer de l'acceptation ou du rejet de sa demande.
 
