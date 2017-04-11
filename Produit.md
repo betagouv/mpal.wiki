@@ -12,7 +12,7 @@ Cette page récapitule les différents aspects du produit : fonctionnement, voca
 
 - **Agent** : une personne physique se connectant au service via [[Clavis]], en tant que représentante d'un intervenant.
 - **Clavis** : le service d'authentification unique utilisé par les intervenants institutionnels sur la plateforme (opérateurs, instructeurs, PRIS). _[[Plus d’informations|Clavis]]_
-- **Demandeur** : le particulier à l'origine d'une demande d'aide à la rénovation. Par exemple, « je voudrais remplacer ma chaudière par un modèle plus performant énergétiquement ».
+- **Demandeur** : le particulier à l'origine d'une demande d'aide à la rénovation. Par exemple, « je voudrais remplacer ma chaudière par un modèle plus performant énergétiquement ».
 - **Instructeur** : un service de l'administration territoriale, qui va vérifier l'état de validité du dossier et instruire la demande de subventions.
 - **Intervenant** : une personne morale représentant un service intervenant sur le dossier : opérateur, service instructeur, ou PRIS.
 - **Opérateur** : une entreprise de rénovation qui va aider un demandeur à construire son projet.
