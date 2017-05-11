@@ -7,7 +7,7 @@ Pour une vue générale du fonctionnement du service, et du vocabulaire employé
 ## Environnements
 - Prod : http://anah.beta.gouv.fr (pas encore opérationnelle)
 - Pré-prod : http://anah-demo.beta.gouv.fr
-- Staging : https://aideanah-staging.herokuapp.com
+- Staging : https://anah-staging.beta.gouv.fr
 
 ## Tableau de planification
 - JIRA : https://anah-produits.atlassian.net/projects/PF/issues
