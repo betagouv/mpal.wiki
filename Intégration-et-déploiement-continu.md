@@ -3,9 +3,9 @@ Le projet utilise CircleCI pour l'intégration et le déploiement continu.
 _Voir aussi : [[Hébergement]]_
 
 ## Staging
-https://aideanah-staging.herokuapp.com
+https://anah-staging.beta.gouv.fr
 
-Les commits poussés sur la branche `staging` sont automatiquement buildés par CircleCI, et déployés sur l'environnement de _staging_ sur Heroku.
+Les commits poussés sur la branche `staging` sont automatiquement buildés par CircleCI, et déployés sur l'environnement de _staging_ sur Scalingo.
 
 ## Démo
 https://anah-demo.beta.gouv.fr
