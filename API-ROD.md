@@ -88,7 +88,7 @@ curl -H "Authorization: Bearer <clef-d'API>" "https://rod-dev.anah.fr/api/v1/int
       "operateurs": [
         {
           "raison_sociale": "LES COMPAGNONS BATISSEURS",
-          "email": "f.fontaine@compagnonsbatisseurs.eu",
+          "email": "redacted@compagnonsbatisseurs.eu",
           "siret": "53181408500027",
           "adresse_postal": {
             "adresse": "16 rue de la Barre",
@@ -104,7 +104,7 @@ curl -H "Authorization: Bearer <clef-d'API>" "https://rod-dev.anah.fr/api/v1/int
   "service_instructeur": [
     {
       "raison_sociale": "Direction Départementale des Territoires du Rhône",
-      "email": "ddt@rhone.gouv.fr",
+      "email": "redacted@rhone.gouv.fr",
       "siret": "",
       "adresse_postale": {
         "adresse1": "165 rue Garibaldi",
@@ -129,7 +129,7 @@ curl -H "Authorization: Bearer <clef-d'API>" "https://rod-dev.anah.fr/api/v1/int
         "ville": "Lyon"
       },
       "tel": "04 37 48 25 90",
-      "email": "contact@infoenergie69-grandlyon.org",
+      "email": "redacted@infoenergie69-grandlyon.org",
       "web": "http://www.infoenergie69-grandlyon.org"
     }
   ]
