@@ -22,6 +22,7 @@ Voir la page [[Hébergement]].
 - [[API Particulier]] : récupérer les avis d'imposition des occupants.
 - [[API BAN]] : convertir une adresse postale en donnée structurée.
 - [[API Opal|Opal]] : envoyer un dossier au service d'instruction.
+- [[API ROD]] : récupérer la liste des intervenants pour une adresse donnée.
 - [[Clavis]] : le service de <abbr title="Single Sign-On">SSO</abbr> utilisé par l'Anah.
 
 ## Retours usagers en ligne
