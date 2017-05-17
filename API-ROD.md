@@ -135,7 +135,3 @@ curl -H "Authorization: Bearer <clef-d'API>" "https://rod-dev.anah.fr/api/v1/int
   ]
 }
 ```
-
-## Documentation
-
-_Incoming_
