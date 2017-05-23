@@ -2,7 +2,7 @@ Un particulier qui dépose une demande peut être mis en contact avec un PRIS, e
 
 Le PRIS et les opérateurs dépendent de l'adresse du logement à rénover : une série de règles métiers complexes assignent des intervenants à chaque adresse, en fonction du département, de l'existence d'une zone d'intervention spécifique de l'Anah dans un quartier particulier, etc.
 
-Pour déterminer ces intervenants pour une demande donnée, le service utilise l'API ROD (Référentiel Opérateur). Cet API a été développé par l'Anah en interne.
+Pour déterminer ces intervenants pour une demande donnée, le service utilise l'**API ROD (Référentiel d'Orientation du Demandeur)**. Cet API a été développé par l'Anah en interne.
 
 ## Utilisation
 
