@@ -6,7 +6,7 @@
 | API Entreprise  | -                                    |
 | API Particulier | https://particulier-test.api.gouv.fr |
 | Clavis          | https://preprod-clavis.anah.fr       |
-| Opal            | http://gene.anah.gouv.fr             |
+| Opal            | https://opal.ecole.anah.gouv.fr      |
 
 # Démo : https://anah-demo.beta.gouv.fr
 
