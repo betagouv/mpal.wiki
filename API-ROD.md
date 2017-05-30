@@ -18,13 +18,13 @@ Pour déterminer ces intervenants pour une demande donnée, le service utilise l
 ## Exemple
 
 **Requête**
-```
+```sh
 curl -H "Authorization: Bearer <clef-d'API>" "https://rod-dev.anah.fr/api/v1/intervenants?adresse=6%20place%20carnot%20lyon&thematiques=energie"
 ```
 
 **Réponse**
 
-```
+```json
 {
   "code_commune": "69382",
   "operation_programmee": [
@@ -135,3 +135,13 @@ curl -H "Authorization: Bearer <clef-d'API>" "https://rod-dev.anah.fr/api/v1/int
   ]
 }
 ```
+
+## Gestion des comptes de test Clavis (SSO)
+
+Un bouchon d’API ROD est disponible en `ruby` :
+
+https://github.com/sgmap/mpal-rod/
+
+Une version est en ligne à l’adresse :
+
+https://mpal-rod.scalingo.io/api/v1/intervenants?adresse=6%20place%20carnot%20lyon&thematiques=energie
