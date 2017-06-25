@@ -9,4 +9,4 @@ Vocabulaire :
 - *incident* : ce qui fait que le service n’est plus rendu à l’utilisateur
 - *problème* : cause sous-jacente d’un incident
 
-Un incident peut être résolu sans que le problème soit corrigé, nous parlons dans ce cas de "solution de contournement".
+Un incident peut être résolu sans que le problème ne soit corrigé, nous parlons dans ce cas de "solution de contournement".
