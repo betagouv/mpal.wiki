@@ -32,7 +32,7 @@ Plan proposé :
 
 ## 3.6. À quel moment la première personne pouvant résoudre l’incident a-t-elle été avertie ?
 
-## 3.7. À quel moment la première personne pouvant résoudre l’incident a commencé à travailler dessus ?
+## 3.7. À quel moment la première personne pouvant résoudre l’incident a-t-elle commencé à travailler dessus ?
 
 ## 3.8. À quel moment l’incident a-t-il été résolu ?
 
