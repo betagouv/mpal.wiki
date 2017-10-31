@@ -15,7 +15,7 @@ Les commits poussés sur la branche `master` sont automatiquement buildés par C
 Il est possible d'utiliser le script `scripts/demo-deploy.sh`, qui effectue quelques vérifications avant de merger la branche `staging` dans `master`.
 
 ## Production
-https://anah.beta.gouv.fr
+https://monprojet.anah.gouv.fr
 
 Les commits taggés avec un tag `production-*` sont automatiquement buildés par CircleCI, et déployés sur l'environnement de _production_ sur Scalingo.
 
