@@ -5,7 +5,7 @@
 Pour une vue générale du fonctionnement du service, et du vocabulaire employé, voir la page [[Produit]].
 
 ## Environnements
-- Prod : https://anah.beta.gouv.fr
+- Prod : https://anah.gouv.fr
 - Pré-prod : https://anah-demo.beta.gouv.fr
 - Staging : https://anah-staging.beta.gouv.fr
 
