@@ -7,6 +7,8 @@ Pour une vue générale du fonctionnement du service, et du vocabulaire employé
 ## Environnements
 - Prod : https://anah.gouv.fr
 - Pré-prod : https://anah-demo.beta.gouv.fr
+- Formation1 : https://anah-formation1.scalingo.io/
+- Formation2 : https://anah-formation2.scalingo.io/
 - Staging : https://anah-staging.beta.gouv.fr
 
 ## Tableau de planification
