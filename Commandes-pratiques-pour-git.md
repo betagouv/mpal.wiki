@@ -88,7 +88,7 @@ Cela permet d'avoir une séquence de travail de la forme :
 
 **Proposer une PR**
 
-- Créer et configurer une branche pour une nouvelle fonctionnalité : `git feat ma-story`
+- Créer et configurer une branche pour une nouvelle fonctionnalité : `git feat pf233-ma-story`
 - Écrire du code
 - Committer les changements : `git commit -m "PF233 implémente ma story"`
 - Publier la branche pour préparer la PR : `git pfo`
