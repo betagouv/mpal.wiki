@@ -9,6 +9,8 @@ Pour une vue générale du fonctionnement du service, et du vocabulaire employé
 - Pré-prod : https://anah-demo.beta.gouv.fr
 - Formation1 : https://anah-formation1.scalingo.io/
 - Formation2 : https://anah-formation2.scalingo.io/
+- Formation3 : https://anah-formation3.scalingo.io/
+- Formation4 : https://anah-formation4.scalingo.io/
 - Staging : https://anah-staging.beta.gouv.fr
 
 ## Tableau de planification
